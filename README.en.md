@@ -18,14 +18,14 @@ Works **completely offline**, on Windows and Linux, including older computers.
 
 ## Download
 
-Latest version: **[BlokBa 2.2.2](../../releases/latest)**
+Latest version: **[BlokBa 2.2.5](../../releases/latest)**
 
 | System | Download | Note |
 |---|---|---|
-| Windows 10/11 | **[BlokBa-2.2.2-Setup.exe](https://github.com/DinoIsanovic/BlokBa-app/releases/latest/download/BlokBa-2.2.2-Setup.exe)** | Recommended — install once |
-| Windows 10/11 | [BlokBa-2.2.2-portable.exe](https://github.com/DinoIsanovic/BlokBa-app/releases/latest/download/BlokBa-2.2.2-portable.exe) | No installation, e.g. from a USB stick |
-| Linux (64-bit) | **[BlokBa-2.2.2.AppImage](https://github.com/DinoIsanovic/BlokBa-app/releases/latest/download/BlokBa-2.2.2.AppImage)** | Single file, no installation |
-| Linux (Debian/Ubuntu) | [BlokBa_2.2.2_amd64.deb](https://github.com/DinoIsanovic/BlokBa-app/releases/latest/download/BlokBa_2.2.2_amd64.deb) | Standard .deb package |
+| Windows 10/11 | **[BlokBa-2.2.5-Setup.exe](https://github.com/DinoIsanovic/BlokBa-app/releases/latest/download/BlokBa-2.2.5-Setup.exe)** | Recommended — install once |
+| Windows 10/11 | [BlokBa-2.2.5-portable.exe](https://github.com/DinoIsanovic/BlokBa-app/releases/latest/download/BlokBa-2.2.5-portable.exe) | No installation, e.g. from a USB stick |
+| Linux (64-bit) | **[BlokBa-2.2.5.AppImage](https://github.com/DinoIsanovic/BlokBa-app/releases/latest/download/BlokBa-2.2.5.AppImage)** | Single file, no installation |
+| Linux (Debian/Ubuntu) | [BlokBa_2.2.5_amd64.deb](https://github.com/DinoIsanovic/BlokBa-app/releases/latest/download/BlokBa_2.2.5_amd64.deb) | Standard .deb package |
 
 First-run instructions are [below](#first-run).
 
@@ -78,6 +78,8 @@ step. Each lesson ends with an **independent task**.
 - **Each line is checked while typing** — a mistake is marked right away,
   not only when the program runs
 - The editor keeps indentation after `if`, `for`, `while` and `def`
+- A program runs in its own folder, so it can open a file next to it and
+  import its own module, just like in real Python
 - Everything saves automatically, with earlier versions to go back to
 
 ### ✅ Python exercises with checking
@@ -130,6 +132,8 @@ are **53** of them, ordered along the curriculum, and each one checks itself.
 - The robot's explanation comes with a tip for that particular error in
   that exercise, e.g. what to do when `int()` gets a
   decimal number.
+- **🎬 Video help** opens a short video for that exercise on YouTube. All 53
+  exercises have one. The videos are in Bosnian and need internet.
 - **👁 Solution** shows the solution, **↺ Start over** resets the exercise,
   and the arrows lead to the previous and next exercise.
 - **▶ Run** and **Step** work inside an exercise too, with the variable
@@ -151,6 +155,20 @@ are **53** of them, ordered along the curriculum, and each one checks itself.
   and run, without switching to another program.
 - On the projector, the program from an exercise can be run step by step,
   with the variable table.
+
+### 🎮 Making games
+Blocks can also become **a real game in its own window**: characters moved
+with the keyboard and mouse, points, a maze, sound and music. Switch it on in
+the menu **Program → Mode: game (Pygame Zero)**. A finished example, *Collect
+the stars*, is in the **Examples** menu.
+
+- Blocks follow the parts of a game: setup, screen, movement, keys and mouse,
+  time, sound
+- The code is a real **Pygame Zero** program. It opens in the Python editor,
+  and game code can be turned back into blocks
+- Your own images, sounds and music are added with a button (**➕ Add image**)
+  and kept next to the program
+- A block warns you when it sits in a place where it doesn't work in a game
 
 ### 👀 See what the program does
 - **The variable table** updates live while the program runs, with data types
@@ -217,18 +235,22 @@ The AppImage needs permission to run: right-click → *Properties* →
 *Permissions* → *Is executable*, or in a terminal:
 
 ```bash
-chmod +x BlokBa-2.2.2.AppImage
-./BlokBa-2.2.2.AppImage
+chmod +x BlokBa-2.2.5.AppImage
+./BlokBa-2.2.5.AppImage
 ```
 
 On Debian and Ubuntu you can install the `.deb` package instead:
 
 ```bash
-sudo dpkg -i BlokBa_2.2.2_amd64.deb
+sudo dpkg -i BlokBa_2.2.5_amd64.deb
 ```
 
 **Python 3.10 or newer** is required. Most distributions already have it; if
 not, BlokBa says so and prints the install command.
+
+**For games**, BlokBa carries the libraries for Python 3.14. With another
+Python version it downloads them from the internet, only the first time a game
+is run. Debian and Ubuntu may also need `sudo apt install python3-venv`.
 
 ---
 

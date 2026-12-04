@@ -19,14 +19,14 @@ računarima.
 
 ## Preuzimanje
 
-Najnovija verzija: **[BlokBa 2.2.2](../../releases/latest)**
+Najnovija verzija: **[BlokBa 2.2.5](../../releases/latest)**
 
 | Sistem | Preuzimanje | Napomena |
 |---|---|---|
-| Windows 10/11 | **[BlokBa-2.2.2-Setup.exe](https://github.com/DinoIsanovic/BlokBa-app/releases/latest/download/BlokBa-2.2.2-Setup.exe)** | Preporučeno — instalira se jednom |
-| Windows 10/11 | [BlokBa-2.2.2-portable.exe](https://github.com/DinoIsanovic/BlokBa-app/releases/latest/download/BlokBa-2.2.2-portable.exe) | Bez instalacije, npr. sa USB-a |
-| Linux (64-bit) | **[BlokBa-2.2.2.AppImage](https://github.com/DinoIsanovic/BlokBa-app/releases/latest/download/BlokBa-2.2.2.AppImage)** | Jedan fajl, bez instalacije |
-| Linux (Debian/Ubuntu) | [BlokBa_2.2.2_amd64.deb](https://github.com/DinoIsanovic/BlokBa-app/releases/latest/download/BlokBa_2.2.2_amd64.deb) | Standardni .deb paket |
+| Windows 10/11 | **[BlokBa-2.2.5-Setup.exe](https://github.com/DinoIsanovic/BlokBa-app/releases/latest/download/BlokBa-2.2.5-Setup.exe)** | Preporučeno — instalira se jednom |
+| Windows 10/11 | [BlokBa-2.2.5-portable.exe](https://github.com/DinoIsanovic/BlokBa-app/releases/latest/download/BlokBa-2.2.5-portable.exe) | Bez instalacije, npr. sa USB-a |
+| Linux (64-bit) | **[BlokBa-2.2.5.AppImage](https://github.com/DinoIsanovic/BlokBa-app/releases/latest/download/BlokBa-2.2.5.AppImage)** | Jedan fajl, bez instalacije |
+| Linux (Debian/Ubuntu) | [BlokBa_2.2.5_amd64.deb](https://github.com/DinoIsanovic/BlokBa-app/releases/latest/download/BlokBa_2.2.5_amd64.deb) | Standardni .deb paket |
 
 Upute za prvo pokretanje su [niže](#prvo-pokretanje).
 
@@ -78,11 +78,16 @@ pravog Python koda, sa kvizovima i logičkim testovima. Otvara se iz menija
 
 ![Skripta „Učimo BlokBa" — naslovna strana sa karticama](slike/skripta.png)
 
+U istom meniju je i skripta **Učimo igru — Skupljaj zvijezde**, koja u četiri
+koraka vodi do gotove igre.
+
 ### 🐍 Python editor
 - Programi se čuvaju kao obični `.py` fajlovi u učenikovoj fascikli
 - **Red se provjerava dok se kuca** — greška se označi odmah, ne tek pri
   pokretanju
 - Editor sam drži uvlaku poslije `if`, `for`, `while` i `def`
+- Program radi u svojoj fascikli, pa može otvoriti fajl koji je pored njega i
+  uvesti vlastiti modul, kao u pravom Pythonu
 - Sve se sprema samo, uz ranije verzije za povratak
 
 ### ✅ Python vježbe sa provjerom
@@ -131,6 +136,8 @@ redom gradiva, a svaka se sama provjerava.
   konkretan savjet za tu vježbu.
 - Uz robotovo objašnjenje stoji i savjet za baš tu grešku u toj vježbi,
   npr. šta učiniti kad `int()` dobije decimalni broj.
+- **🎬 Video pomoć** otvara kratak film za tu vježbu na YouTubeu. Ima ga
+  svaka od 53 vježbe. Za film treba internet.
 - **👁 Rješenje** pokazuje rješenje, **↺ Ispočetka** vraća vježbu na početak,
   a strelice vode na prethodnu i sljedeću vježbu.
 - **▶ Pokreni** i **Korak** rade i u vježbi, uz tabelu varijabli.
@@ -150,6 +157,20 @@ redom gradiva, a svaka se sama provjerava.
   pokreće, bez prelaska u drugi program.
 - Na projektoru se program iz vježbe može izvršavati korak po korak, uz
   tabelu varijabli.
+
+### 🎮 Izrada igara
+Od blokova može nastati i **prava igra u svom prozoru**: likovi koji se kreću
+tipkama i mišem, bodovi, labirint, zvuk i muzika. Uključuje se u meniju
+**Program → Način rada: igra (Pygame Zero)**, a gotov primjer *Skupljaj
+zvijezde* je u meniju **Primjeri**.
+
+- Blokovi su poredani po dijelovima igre: priprema, ekran, kretanje, tipke i
+  miš, vrijeme, zvuk
+- Kod je pravi **Pygame Zero** program. Može se otvoriti u Python editoru, a
+  kod igre se može vratiti u blokove
+- Vlastite slike, zvukovi i muzika dodaju se dugmetom (**➕ Dodaj lik**) i
+  čuvaju pored programa
+- Blok sam upozori kad stoji na mjestu gdje u igri ne radi
 
 ### 👀 Vidi se šta program radi
 - **Tabela varijabli** se mijenja uživo dok program radi, sa tipom podatka
@@ -215,18 +236,22 @@ AppImage treba dozvolu za izvršavanje: desni klik → *Properties* →
 *Permissions* → *Is executable*, ili u terminalu:
 
 ```bash
-chmod +x BlokBa-2.2.2.AppImage
-./BlokBa-2.2.2.AppImage
+chmod +x BlokBa-2.2.5.AppImage
+./BlokBa-2.2.5.AppImage
 ```
 
 Na Debianu i Ubuntuu može se instalirati i `.deb` paket:
 
 ```bash
-sudo dpkg -i BlokBa_2.2.2_amd64.deb
+sudo dpkg -i BlokBa_2.2.5_amd64.deb
 ```
 
 Potreban je **Python 3.10 ili noviji**. Većina distribucija ga već ima; ako
 ga nema, BlokBa javi i ispiše komandu za instalaciju.
+
+**Za igre** BlokBa nosi biblioteke za Python 3.14. Uz drugu verziju Pythona
+preuzima ih sa interneta, samo pri prvom pokretanju igre. Na Debianu i Ubuntuu
+može zatrebati i `sudo apt install python3-venv`.
 
 ---
 
