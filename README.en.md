@@ -18,14 +18,14 @@ Works **completely offline**, on Windows and Linux, including older computers.
 
 ## Download
 
-Latest version: **[BlokBa 2.2.5](../../releases/latest)**
+Latest version: **[BlokBa 2.2.6](../../releases/latest)**
 
 | System | Download | Note |
 |---|---|---|
-| Windows 10/11 | **[BlokBa-2.2.5-Setup.exe](https://github.com/DinoIsanovic/BlokBa-app/releases/latest/download/BlokBa-2.2.5-Setup.exe)** | Recommended — install once |
-| Windows 10/11 | [BlokBa-2.2.5-portable.exe](https://github.com/DinoIsanovic/BlokBa-app/releases/latest/download/BlokBa-2.2.5-portable.exe) | No installation, e.g. from a USB stick |
-| Linux (64-bit) | **[BlokBa-2.2.5.AppImage](https://github.com/DinoIsanovic/BlokBa-app/releases/latest/download/BlokBa-2.2.5.AppImage)** | Single file, no installation |
-| Linux (Debian/Ubuntu) | [BlokBa_2.2.5_amd64.deb](https://github.com/DinoIsanovic/BlokBa-app/releases/latest/download/BlokBa_2.2.5_amd64.deb) | Standard .deb package |
+| Windows 10/11 | **[BlokBa-2.2.6-Setup.exe](https://github.com/DinoIsanovic/BlokBa-app/releases/latest/download/BlokBa-2.2.6-Setup.exe)** | Recommended — install once |
+| Windows 10/11 | [BlokBa-2.2.6-portable.exe](https://github.com/DinoIsanovic/BlokBa-app/releases/latest/download/BlokBa-2.2.6-portable.exe) | No installation, e.g. from a USB stick |
+| Linux (64-bit) | **[BlokBa-2.2.6.AppImage](https://github.com/DinoIsanovic/BlokBa-app/releases/latest/download/BlokBa-2.2.6.AppImage)** | Single file, no installation |
+| Linux (Debian/Ubuntu) | [BlokBa_2.2.6_amd64.deb](https://github.com/DinoIsanovic/BlokBa-app/releases/latest/download/BlokBa_2.2.6_amd64.deb) | Standard .deb package |
 
 First-run instructions are [below](#first-run).
 
@@ -235,14 +235,14 @@ The AppImage needs permission to run: right-click → *Properties* →
 *Permissions* → *Is executable*, or in a terminal:
 
 ```bash
-chmod +x BlokBa-2.2.5.AppImage
-./BlokBa-2.2.5.AppImage
+chmod +x BlokBa-2.2.6.AppImage
+./BlokBa-2.2.6.AppImage
 ```
 
 On Debian and Ubuntu you can install the `.deb` package instead:
 
 ```bash
-sudo dpkg -i BlokBa_2.2.5_amd64.deb
+sudo dpkg -i BlokBa_2.2.6_amd64.deb
 ```
 
 **Python 3.10 or newer** is required. Most distributions already have it; if
