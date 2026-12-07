@@ -80,6 +80,8 @@ step. Each lesson ends with an **independent task**.
 - The editor keeps indentation after `if`, `for`, `while` and `def`
 - A program runs in its own folder, so it can open a file next to it and
   import its own module, just like in real Python
+- An existing `.py` file opens from **File → Open Python file (.py)…** — its
+  folder becomes the project
 - Everything saves automatically, with earlier versions to go back to
 
 ### ✅ Python exercises with checking

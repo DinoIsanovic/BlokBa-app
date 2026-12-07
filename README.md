@@ -88,6 +88,8 @@ koraka vodi do gotove igre.
 - Editor sam drži uvlaku poslije `if`, `for`, `while` i `def`
 - Program radi u svojoj fascikli, pa može otvoriti fajl koji je pored njega i
   uvesti vlastiti modul, kao u pravom Pythonu
+- Postojeći `.py` fajl otvara se iz menija **Datoteka → Otvori Python fajl
+  (.py)…** — njegova fascikla postaje projekat
 - Sve se sprema samo, uz ranije verzije za povratak
 
 ### ✅ Python vježbe sa provjerom

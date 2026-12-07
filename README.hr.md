@@ -88,6 +88,8 @@ U istom izborniku je i skripta **Učimo igru — Skupljaj zvijezde**, koja u
 - Editor sam drži uvlaku nakon `if`, `for`, `while` i `def`
 - Program radi u svojoj mapi, pa može otvoriti datoteku koja je pored njega i
   uvesti vlastiti modul, kao u pravom Pythonu
+- Postojeća `.py` datoteka otvara se iz izbornika **Datoteka → Otvori Python
+  datoteku (.py)…** — njezina mapa postaje projekt
 - Sve se sprema samo, uz ranije verzije za povratak
 
 ### ✅ Python vježbe s provjerom

@@ -83,6 +83,8 @@ jeden Schritt. Am Ende jeder Lektion steht eine **eigenständige Aufgabe**.
 - Der Editor hält die Einrückung nach `if`, `for`, `while` und `def`
 - Ein Programm läuft in seinem eigenen Ordner und kann daher eine Datei daneben
   öffnen und ein eigenes Modul importieren, wie in echtem Python
+- Eine vorhandene `.py`-Datei öffnet sich über **Datei → Python-Datei öffnen
+  (.py)…** — ihr Ordner wird zum Projekt
 - Alles wird automatisch gespeichert, mit früheren Versionen zum Zurückgehen
 
 ### ✅ Python-Übungen mit Prüfung
