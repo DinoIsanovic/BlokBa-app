@@ -19,14 +19,14 @@ računalima.
 
 ## Preuzimanje
 
-Najnovija verzija: **[BlokBa 2.2.6](../../releases/latest)**
+Najnovija verzija: **[BlokBa 2.2.7](../../releases/latest)**
 
 | Sustav | Preuzimanje | Napomena |
 |---|---|---|
-| Windows 10/11 | **[BlokBa-2.2.6-Setup.exe](https://github.com/DinoIsanovic/BlokBa-app/releases/latest/download/BlokBa-2.2.6-Setup.exe)** | Preporučeno — instalira se jednom |
-| Windows 10/11 | [BlokBa-2.2.6-portable.exe](https://github.com/DinoIsanovic/BlokBa-app/releases/latest/download/BlokBa-2.2.6-portable.exe) | Bez instalacije, npr. s USB-a |
-| Linux (64-bit) | **[BlokBa-2.2.6.AppImage](https://github.com/DinoIsanovic/BlokBa-app/releases/latest/download/BlokBa-2.2.6.AppImage)** | Jedna datoteka, bez instalacije |
-| Linux (Debian/Ubuntu) | [BlokBa_2.2.6_amd64.deb](https://github.com/DinoIsanovic/BlokBa-app/releases/latest/download/BlokBa_2.2.6_amd64.deb) | Standardni .deb paket |
+| Windows 10/11 | **[BlokBa-2.2.7-Setup.exe](https://github.com/DinoIsanovic/BlokBa-app/releases/latest/download/BlokBa-2.2.7-Setup.exe)** | Preporučeno — instalira se jednom |
+| Windows 10/11 | [BlokBa-2.2.7-portable.exe](https://github.com/DinoIsanovic/BlokBa-app/releases/latest/download/BlokBa-2.2.7-portable.exe) | Bez instalacije, npr. s USB-a |
+| Linux (64-bit) | **[BlokBa-2.2.7.AppImage](https://github.com/DinoIsanovic/BlokBa-app/releases/latest/download/BlokBa-2.2.7.AppImage)** | Jedna datoteka, bez instalacije |
+| Linux (Debian/Ubuntu) | [BlokBa_2.2.7_amd64.deb](https://github.com/DinoIsanovic/BlokBa-app/releases/latest/download/BlokBa_2.2.7_amd64.deb) | Standardni .deb paket |
 
 Upute za prvo pokretanje su [niže](#prvo-pokretanje).
 
@@ -236,14 +236,14 @@ AppImage treba dozvolu za izvršavanje: desni klik → *Properties* →
 *Permissions* → *Is executable*, ili u terminalu:
 
 ```bash
-chmod +x BlokBa-2.2.6.AppImage
-./BlokBa-2.2.6.AppImage
+chmod +x BlokBa-2.2.7.AppImage
+./BlokBa-2.2.7.AppImage
 ```
 
 Na Debianu i Ubuntuu može se instalirati i `.deb` paket:
 
 ```bash
-sudo dpkg -i BlokBa_2.2.6_amd64.deb
+sudo dpkg -i BlokBa_2.2.7_amd64.deb
 ```
 
 Potreban je **Python 3.10 ili noviji**. Većina distribucija ga već ima; ako
