@@ -134,8 +134,6 @@ are **53** of them, ordered along the curriculum, and each one checks itself.
 - The robot's explanation comes with a tip for that particular error in
   that exercise, e.g. what to do when `int()` gets a
   decimal number.
-- **🎬 Video help** opens a short video for that exercise on YouTube. All 53
-  exercises have one. The videos are in Bosnian and need internet.
 - **👁 Solution** shows the solution, **↺ Start over** resets the exercise,
   and the arrows lead to the previous and next exercise.
 - **▶ Run** and **Step** work inside an exercise too, with the variable

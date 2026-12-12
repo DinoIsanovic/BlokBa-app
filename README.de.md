@@ -139,8 +139,6 @@ selbst.
 - Neben der Erklärung des Roboters steht ein Hinweis zu genau diesem Fehler
   in dieser Übung, z. B. was zu tun ist, wenn `int()`
   eine Dezimalzahl bekommt.
-- **🎬 Video-Hilfe** öffnet ein kurzes Video zu dieser Übung auf YouTube. Jede
-  der 53 Übungen hat eines. Die Videos sind auf Bosnisch und brauchen Internet.
 - **👁 Lösung** zeigt die Lösung, **↺ Neu beginnen** setzt die Übung zurück, und
   die Pfeile führen zur vorherigen und nächsten Übung.
 - **▶ Ausführen** und **Schritt** funktionieren auch in der Übung, mit der
