@@ -163,14 +163,24 @@ redom gradiva, a svaka se sama provjerava.
 
 ### 🎮 Izrada igara
 Od blokova može nastati i **prava igra u svom prozoru**: likovi koji se kreću
-tipkama i mišem, bodovi, labirint, zvuk i muzika. Uključuje se u meniju
+tipkama i mišem, bodovi, lavirint, zvuk i muzika. Uključuje se u meniju
 **Program → Način rada: igra (Pygame Zero)**, a gotov primjer *Skupljaj
 zvijezde* je u meniju **Primjeri**.
+
+| Skupljaj zvijezde | Lavirint sa satom | Svemirska igra |
+|:---:|:---:|:---:|
+| ![Igra Skupljaj zvijezde: lik hvata zvijezdu koja pada](slike/igra-zvijezde.png) | ![Igra Lavirint sa satom: pingvin traži crveni izlaz](slike/igra-lavirint.png) | ![Svemirska igra: brod laserom gađa meteore](slike/igra-svemir.png) |
+| [🎬 Film, 11:36](https://youtu.be/3k9eNcywtuM) | [🎬 Film, 14:42](https://youtu.be/VhVqpupjV1k) | [🎬 Film, 17:54](https://youtu.be/mhXQPW8ouFs) |
+
+Sve tri igre korak po korak pravimo u skripti **Pomoć → BlokBa učimo kroz igru**
+i u filmovima, od plana na papiru do gotove igre.
 
 - Blokovi su poredani po dijelovima igre: priprema, ekran, kretanje, tipke i
   miš, vrijeme, zvuk
 - Kod je pravi **Pygame Zero** program. Može se otvoriti u Python editoru, a
   kod igre se može vratiti u blokove
+- Slike za sve tri igre su već u programu: zvijezda, pingvin, lavirint, brod,
+  laser, meteor, svemir
 - Vlastite slike, zvukovi i muzika dodaju se dugmetom (**➕ Dodaj lik**) i
   čuvaju pored programa
 - Blok sam upozori kad stoji na mjestu gdje u igri ne radi

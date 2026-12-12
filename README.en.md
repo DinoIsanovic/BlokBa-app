@@ -164,10 +164,16 @@ with the keyboard and mouse, points, a maze, sound and music. Switch it on in
 the menu **Program → Mode: game (Pygame Zero)**. A finished example, *Collect
 the stars*, is in the **Examples** menu.
 
+| Collect the stars | Maze with a timer | Space game |
+|:---:|:---:|:---:|
+| ![Collect the stars: a character catches a falling star](slike/igra-zvijezde.png) | ![Maze with a timer: a penguin looks for the red exit](slike/igra-lavirint.png) | ![Space game: a ship shoots meteors with a laser](slike/igra-svemir.png) |
+
 - Blocks follow the parts of a game: setup, screen, movement, keys and mouse,
   time, sound
 - The code is a real **Pygame Zero** program. It opens in the Python editor,
   and game code can be turned back into blocks
+- The images for all three games are built in: star, penguin, maze, ship,
+  laser, meteor, space
 - Your own images, sounds and music are added with a button (**➕ Add image**)
   and kept next to the program
 - A block warns you when it sits in a place where it doesn't work in a game

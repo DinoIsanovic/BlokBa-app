@@ -170,10 +170,16 @@ Figuren, die sich mit Tastatur und Maus bewegen, Punkte, ein Labyrinth, Ton und
 Musik. Eingeschaltet wird das im Menü **Programm → Mode: game (Pygame Zero)**.
 Ein fertiges Beispiel, *Collect the stars*, steht im Menü **Beispiele**.
 
+| Sterne sammeln | Labyrinth mit Uhr | Weltraumspiel |
+|:---:|:---:|:---:|
+| ![Sterne sammeln: Eine Figur fängt einen fallenden Stern](slike/igra-zvijezde.png) | ![Labyrinth mit Uhr: Ein Pinguin sucht den roten Ausgang](slike/igra-lavirint.png) | ![Weltraumspiel: Ein Raumschiff schießt mit dem Laser auf Meteore](slike/igra-svemir.png) |
+
 - Die Blöcke folgen den Teilen eines Spiels: Vorbereitung, Bildschirm, Bewegung,
   Tasten und Maus, Zeit, Ton
 - Der Code ist ein echtes **Pygame-Zero**-Programm. Er lässt sich im
   Python-Editor öffnen, und Spielcode lässt sich wieder in Blöcke umwandeln
+- Die Bilder für alle drei Spiele sind schon eingebaut: Stern, Pinguin,
+  Labyrinth, Raumschiff, Laser, Meteor, Weltraum
 - Eigene Bilder, Töne und Musik werden per Schaltfläche (**➕ Add image**)
   hinzugefügt und neben dem Programm gespeichert
 - Ein Block warnt, wenn er an einer Stelle steht, an der er im Spiel nicht

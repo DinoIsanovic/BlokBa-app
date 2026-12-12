@@ -80,7 +80,7 @@ pravog Python koda, s kvizovima i logičkim testovima. Otvara se iz izbornika
 
 U istom izborniku je i skripta **BlokBa učimo kroz igru**, koja korak po korak
 vodi do tri gotove igre: *Skupljaj zvijezde*, *Lavirint sa satom* i *Svemirska
-igra*. Uz svaki korak ide i dio filma na YouTubeu (za film treba internet).
+igra*.
 
 ### 🐍 Python editor
 - Programi se spremaju kao obične `.py` datoteke u učenikovoj mapi
@@ -167,10 +167,19 @@ tipkama i mišem, bodovi, labirint, zvuk i glazba. Uključuje se u izborniku
 **Program → Način rada: igra (Pygame Zero)**, a gotov primjer *Skupljaj
 zvijezde* je u izborniku **Primjeri**.
 
+| Skupljaj zvijezde | Lavirint sa satom | Svemirska igra |
+|:---:|:---:|:---:|
+| ![Igra Skupljaj zvijezde: lik hvata zvijezdu koja pada](slike/igra-zvijezde.png) | ![Igra Lavirint sa satom: pingvin traži crveni izlaz](slike/igra-lavirint.png) | ![Svemirska igra: brod laserom gađa meteore](slike/igra-svemir.png) |
+
+Sve tri igre korak po korak izrađujemo u skripti **Pomoć → BlokBa učimo kroz
+igru**, od plana na papiru do gotove igre.
+
 - Blokovi su poredani po dijelovima igre: priprema, ekran, kretanje, tipke i
   miš, vrijeme, zvuk
 - Kod je pravi **Pygame Zero** program. Može se otvoriti u Python editoru, a
   kod igre može se vratiti u blokove
+- Slike za sve tri igre već su u programu: zvijezda, pingvin, labirint, brod,
+  laser, meteor, svemir
 - Vlastite slike, zvukovi i glazba dodaju se gumbom (**➕ Dodaj lik**) i
   spremaju pored programa
 - Blok sam upozori kad stoji na mjestu gdje u igri ne radi
