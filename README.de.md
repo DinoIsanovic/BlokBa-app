@@ -20,14 +20,14 @@ Rechnern.
 
 ## Download
 
-Neueste Version: **[BlokBa 2.2.7](../../releases/latest)**
+Neueste Version: **[BlokBa 2.2.8](../../releases/latest)**
 
 | System | Download | Hinweis |
 |---|---|---|
-| Windows 10/11 | **[BlokBa-2.2.7-Setup.exe](https://github.com/DinoIsanovic/BlokBa-app/releases/latest/download/BlokBa-2.2.7-Setup.exe)** | Empfohlen — einmal installieren |
-| Windows 10/11 | [BlokBa-2.2.7-portable.exe](https://github.com/DinoIsanovic/BlokBa-app/releases/latest/download/BlokBa-2.2.7-portable.exe) | Ohne Installation, z. B. vom USB-Stick |
-| Linux (64-bit) | **[BlokBa-2.2.7.AppImage](https://github.com/DinoIsanovic/BlokBa-app/releases/latest/download/BlokBa-2.2.7.AppImage)** | Eine Datei, ohne Installation |
-| Linux (Debian/Ubuntu) | [BlokBa_2.2.7_amd64.deb](https://github.com/DinoIsanovic/BlokBa-app/releases/latest/download/BlokBa_2.2.7_amd64.deb) | Standard-.deb-Paket |
+| Windows 10/11 | **[BlokBa-2.2.8-Setup.exe](https://github.com/DinoIsanovic/BlokBa-app/releases/latest/download/BlokBa-2.2.8-Setup.exe)** | Empfohlen — einmal installieren |
+| Windows 10/11 | [BlokBa-2.2.8-portable.exe](https://github.com/DinoIsanovic/BlokBa-app/releases/latest/download/BlokBa-2.2.8-portable.exe) | Ohne Installation, z. B. vom USB-Stick |
+| Linux (64-bit) | **[BlokBa-2.2.8.AppImage](https://github.com/DinoIsanovic/BlokBa-app/releases/latest/download/BlokBa-2.2.8.AppImage)** | Eine Datei, ohne Installation |
+| Linux (Debian/Ubuntu) | [BlokBa_2.2.8_amd64.deb](https://github.com/DinoIsanovic/BlokBa-app/releases/latest/download/BlokBa_2.2.8_amd64.deb) | Standard-.deb-Paket |
 
 Hinweise zum ersten Start stehen [weiter unten](#erster-start).
 
@@ -250,14 +250,14 @@ Das AppImage braucht die Berechtigung zum Ausführen: Rechtsklick →
 *Eigenschaften* → *Zugriffsrechte* → *Ausführbar*, oder im Terminal:
 
 ```bash
-chmod +x BlokBa-2.2.7.AppImage
-./BlokBa-2.2.7.AppImage
+chmod +x BlokBa-2.2.8.AppImage
+./BlokBa-2.2.8.AppImage
 ```
 
 Unter Debian und Ubuntu kann stattdessen das `.deb`-Paket installiert werden:
 
 ```bash
-sudo dpkg -i BlokBa_2.2.7_amd64.deb
+sudo dpkg -i BlokBa_2.2.8_amd64.deb
 ```
 
 Benötigt wird **Python 3.10 oder neuer**. Die meisten Distributionen bringen es
