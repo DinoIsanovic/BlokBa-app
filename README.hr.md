@@ -15,18 +15,21 @@ računalima.
 
 <img width="1400" height="832" alt="BlokBa — blokovi i Python kod jedan pored drugoga" src="slike/naslovna-hr.png" />
 
+[Preuzimanje](#preuzimanje) · [Što nudi](#što-blokba-nudi) · [U nastavi](#primjena-u-nastavi) · [Prvo pokretanje](#prvo-pokretanje) · [BoT s AI modelom](#bot-s-ai-modelom) · [Prijava pogrešaka](#prijava-pogrešaka-i-prijedlozi)
+
 ---
 
 ## Preuzimanje
 
-Najnovija verzija: **[BlokBa 2.2.8](../../releases/latest)**
+Najnovija verzija: **[BlokBa 2.2.10](../../releases/latest)**
 
 | Sustav | Preuzimanje | Napomena |
 |---|---|---|
-| Windows 10/11 | **[BlokBa-2.2.8-Setup.exe](https://github.com/DinoIsanovic/BlokBa-app/releases/latest/download/BlokBa-2.2.8-Setup.exe)** | Preporučeno — instalira se jednom |
-| Windows 10/11 | [BlokBa-2.2.8-portable.exe](https://github.com/DinoIsanovic/BlokBa-app/releases/latest/download/BlokBa-2.2.8-portable.exe) | Bez instalacije, npr. s USB-a |
-| Linux (64-bit) | **[BlokBa-2.2.8.AppImage](https://github.com/DinoIsanovic/BlokBa-app/releases/latest/download/BlokBa-2.2.8.AppImage)** | Jedna datoteka, bez instalacije |
-| Linux (Debian/Ubuntu) | [BlokBa_2.2.8_amd64.deb](https://github.com/DinoIsanovic/BlokBa-app/releases/latest/download/BlokBa_2.2.8_amd64.deb) | Standardni .deb paket |
+| Windows 10/11 | **[BlokBa-2.2.10-Setup.exe](https://github.com/DinoIsanovic/BlokBa-app/releases/latest/download/BlokBa-2.2.10-Setup.exe)** | Preporučeno — instalira se jednom |
+| Windows 10/11 | [BlokBa-2.2.10-portable.exe](https://github.com/DinoIsanovic/BlokBa-app/releases/latest/download/BlokBa-2.2.10-portable.exe) | Bez instalacije, npr. s USB-a |
+| Linux (64-bit) | **[BlokBa-2.2.10.AppImage](https://github.com/DinoIsanovic/BlokBa-app/releases/latest/download/BlokBa-2.2.10.AppImage)** | Jedna datoteka, bez instalacije |
+| Linux (Debian/Ubuntu) | [BlokBa_2.2.10_amd64.deb](https://github.com/DinoIsanovic/BlokBa-app/releases/latest/download/BlokBa_2.2.10_amd64.deb) | Standardni .deb paket |
+| Linux (Manjaro/Arch) | [blokba-2.2.10-1-x86_64.pkg.tar.zst](https://github.com/DinoIsanovic/BlokBa-app/releases/latest/download/blokba-2.2.10-1-x86_64.pkg.tar.zst) | Paket za `pacman` |
 
 Upute za prvo pokretanje su [niže](#prvo-pokretanje).
 
@@ -248,20 +251,26 @@ AppImage treba dozvolu za izvršavanje: desni klik → *Properties* →
 *Permissions* → *Is executable*, ili u terminalu:
 
 ```bash
-chmod +x BlokBa-2.2.8.AppImage
-./BlokBa-2.2.8.AppImage
+chmod +x BlokBa-2.2.10.AppImage
+./BlokBa-2.2.10.AppImage
 ```
 
 Na Debianu i Ubuntuu može se instalirati i `.deb` paket:
 
 ```bash
-sudo dpkg -i BlokBa_2.2.8_amd64.deb
+sudo dpkg -i BlokBa_2.2.10_amd64.deb
+```
+
+Na Manjaru i Archu instalira se `pacman` paket:
+
+```bash
+sudo pacman -U blokba-2.2.10-1-x86_64.pkg.tar.zst
 ```
 
 Potreban je **Python 3.10 ili noviji**. Većina distribucija ga već ima; ako
 ga nema, BlokBa to javi i ispiše naredbu za instalaciju.
 
-**Za igre** BlokBa nosi biblioteke za Python 3.14. Uz drugu verziju Pythona
+**Za igre** BlokBa nosi biblioteke za Python 3.14 i 3.15. Uz drugu verziju Pythona
 preuzima ih s interneta, samo pri prvom pokretanju igre. Na Debianu i Ubuntuu
 može zatrebati i `sudo apt install python3-venv`.
 

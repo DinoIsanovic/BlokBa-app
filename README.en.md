@@ -14,18 +14,21 @@ Works **completely offline**, on Windows and Linux, including older computers.
 
 <img width="1400" height="832" alt="BlokBa — blocks and Python code side by side" src="slike/naslovna-en.png" />
 
+[Download](#download) · [What it offers](#what-blokba-offers) · [In class](#using-blokba-in-class) · [First run](#first-run) · [BoT with an AI model](#bot-with-an-ai-model) · [Bugs](#bugs-and-suggestions)
+
 ---
 
 ## Download
 
-Latest version: **[BlokBa 2.2.8](../../releases/latest)**
+Latest version: **[BlokBa 2.2.10](../../releases/latest)**
 
 | System | Download | Note |
 |---|---|---|
-| Windows 10/11 | **[BlokBa-2.2.8-Setup.exe](https://github.com/DinoIsanovic/BlokBa-app/releases/latest/download/BlokBa-2.2.8-Setup.exe)** | Recommended — install once |
-| Windows 10/11 | [BlokBa-2.2.8-portable.exe](https://github.com/DinoIsanovic/BlokBa-app/releases/latest/download/BlokBa-2.2.8-portable.exe) | No installation, e.g. from a USB stick |
-| Linux (64-bit) | **[BlokBa-2.2.8.AppImage](https://github.com/DinoIsanovic/BlokBa-app/releases/latest/download/BlokBa-2.2.8.AppImage)** | Single file, no installation |
-| Linux (Debian/Ubuntu) | [BlokBa_2.2.8_amd64.deb](https://github.com/DinoIsanovic/BlokBa-app/releases/latest/download/BlokBa_2.2.8_amd64.deb) | Standard .deb package |
+| Windows 10/11 | **[BlokBa-2.2.10-Setup.exe](https://github.com/DinoIsanovic/BlokBa-app/releases/latest/download/BlokBa-2.2.10-Setup.exe)** | Recommended — install once |
+| Windows 10/11 | [BlokBa-2.2.10-portable.exe](https://github.com/DinoIsanovic/BlokBa-app/releases/latest/download/BlokBa-2.2.10-portable.exe) | No installation, e.g. from a USB stick |
+| Linux (64-bit) | **[BlokBa-2.2.10.AppImage](https://github.com/DinoIsanovic/BlokBa-app/releases/latest/download/BlokBa-2.2.10.AppImage)** | Single file, no installation |
+| Linux (Debian/Ubuntu) | [BlokBa_2.2.10_amd64.deb](https://github.com/DinoIsanovic/BlokBa-app/releases/latest/download/BlokBa_2.2.10_amd64.deb) | Standard .deb package |
+| Linux (Manjaro/Arch) | [blokba-2.2.10-1-x86_64.pkg.tar.zst](https://github.com/DinoIsanovic/BlokBa-app/releases/latest/download/blokba-2.2.10-1-x86_64.pkg.tar.zst) | Package for `pacman` |
 
 First-run instructions are [below](#first-run).
 
@@ -241,20 +244,26 @@ The AppImage needs permission to run: right-click → *Properties* →
 *Permissions* → *Is executable*, or in a terminal:
 
 ```bash
-chmod +x BlokBa-2.2.8.AppImage
-./BlokBa-2.2.8.AppImage
+chmod +x BlokBa-2.2.10.AppImage
+./BlokBa-2.2.10.AppImage
 ```
 
 On Debian and Ubuntu you can install the `.deb` package instead:
 
 ```bash
-sudo dpkg -i BlokBa_2.2.8_amd64.deb
+sudo dpkg -i BlokBa_2.2.10_amd64.deb
+```
+
+On Manjaro and Arch, install the `pacman` package:
+
+```bash
+sudo pacman -U blokba-2.2.10-1-x86_64.pkg.tar.zst
 ```
 
 **Python 3.10 or newer** is required. Most distributions already have it; if
 not, BlokBa says so and prints the install command.
 
-**For games**, BlokBa carries the libraries for Python 3.14. With another
+**For games**, BlokBa carries the libraries for Python 3.14 and 3.15. With another
 Python version it downloads them from the internet, only the first time a game
 is run. Debian and Ubuntu may also need `sudo apt install python3-venv`.
 
