@@ -22,15 +22,15 @@ Rechnern.
 
 ## Download
 
-Neueste Version: **[BlokBa 2.2.10](../../releases/latest)**
+Neueste Version: **[BlokBa 2.2.11](../../releases/latest)**
 
 | System | Download | Hinweis |
 |---|---|---|
-| Windows 10/11 | **[BlokBa-2.2.10-Setup.exe](https://github.com/DinoIsanovic/BlokBa-app/releases/latest/download/BlokBa-2.2.10-Setup.exe)** | Empfohlen — einmal installieren |
-| Windows 10/11 | [BlokBa-2.2.10-portable.exe](https://github.com/DinoIsanovic/BlokBa-app/releases/latest/download/BlokBa-2.2.10-portable.exe) | Ohne Installation, z. B. vom USB-Stick |
-| Linux (64-bit) | **[BlokBa-2.2.10.AppImage](https://github.com/DinoIsanovic/BlokBa-app/releases/latest/download/BlokBa-2.2.10.AppImage)** | Eine Datei, ohne Installation |
-| Linux (Debian/Ubuntu) | [BlokBa_2.2.10_amd64.deb](https://github.com/DinoIsanovic/BlokBa-app/releases/latest/download/BlokBa_2.2.10_amd64.deb) | Standard-.deb-Paket |
-| Linux (Manjaro/Arch) | [blokba-2.2.10-1-x86_64.pkg.tar.zst](https://github.com/DinoIsanovic/BlokBa-app/releases/latest/download/blokba-2.2.10-1-x86_64.pkg.tar.zst) | Paket für `pacman` |
+| Windows 10/11 | **[BlokBa-2.2.11-Setup.exe](https://github.com/DinoIsanovic/BlokBa-app/releases/latest/download/BlokBa-2.2.11-Setup.exe)** | Empfohlen — einmal installieren |
+| Windows 10/11 | [BlokBa-2.2.11-portable.exe](https://github.com/DinoIsanovic/BlokBa-app/releases/latest/download/BlokBa-2.2.11-portable.exe) | Ohne Installation, z. B. vom USB-Stick |
+| Linux (64-bit) | **[BlokBa-2.2.11.AppImage](https://github.com/DinoIsanovic/BlokBa-app/releases/latest/download/BlokBa-2.2.11.AppImage)** | Eine Datei, ohne Installation |
+| Linux (Debian/Ubuntu) | [BlokBa_2.2.11_amd64.deb](https://github.com/DinoIsanovic/BlokBa-app/releases/latest/download/BlokBa_2.2.11_amd64.deb) | Standard-.deb-Paket |
+| Linux (Manjaro/Arch) | [blokba-2.2.11-1-x86_64.pkg.tar.zst](https://github.com/DinoIsanovic/BlokBa-app/releases/latest/download/blokba-2.2.11-1-x86_64.pkg.tar.zst) | Paket für `pacman` |
 
 Hinweise zum ersten Start stehen [weiter unten](#erster-start).
 
@@ -257,20 +257,20 @@ Das AppImage braucht die Berechtigung zum Ausführen: Rechtsklick →
 *Eigenschaften* → *Zugriffsrechte* → *Ausführbar*, oder im Terminal:
 
 ```bash
-chmod +x BlokBa-2.2.10.AppImage
-./BlokBa-2.2.10.AppImage
+chmod +x BlokBa-2.2.11.AppImage
+./BlokBa-2.2.11.AppImage
 ```
 
 Unter Debian und Ubuntu kann stattdessen das `.deb`-Paket installiert werden:
 
 ```bash
-sudo dpkg -i BlokBa_2.2.10_amd64.deb
+sudo dpkg -i BlokBa_2.2.11_amd64.deb
 ```
 
 Unter Manjaro und Arch wird das `pacman`-Paket installiert:
 
 ```bash
-sudo pacman -U blokba-2.2.10-1-x86_64.pkg.tar.zst
+sudo pacman -U blokba-2.2.11-1-x86_64.pkg.tar.zst
 ```
 
 Benötigt wird **Python 3.10 oder neuer**. Die meisten Distributionen bringen es
