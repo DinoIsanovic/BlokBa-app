@@ -192,6 +192,22 @@ happened, on which line, and how to fix it. It also recognises infinite
 loops. Works **without internet** and without any setup. Optionally, a real
 AI helper can be switched on — see [BoT with an AI model](#bot-with-an-ai-model).
 
+### 🏆 Competitions
+A school can run a programming competition in **Python and C++**. The competition
+is run by a separate program, **ArenaBa** ([upinitk.com](https://upinitk.com)), on the
+teacher's computer, while students work in BlokBa.
+
+- The student enters a code, and BlokBa finds ArenaBa on the school network by
+  itself
+- During the competition BlokBa fills the whole screen and other options are
+  locked. The teacher can unlock the screen
+- The **Check examples** button runs the program on the examples from the task;
+  points come from hidden tests after submission
+- If the network drops, the student keeps working, and the submission is sent
+  automatically once the connection is back
+- C++ needs the `g++` compiler on the student's computer; it is not part of
+  BlokBa
+
 ### 🌍 Languages
 Interface in **Bosnian** (Latin and Cyrillic), **Croatian**, **English** and
 **German**. The guided tour and exercises are translated.

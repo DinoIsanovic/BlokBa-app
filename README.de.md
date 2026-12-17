@@ -203,6 +203,23 @@ Endlosschleifen. Funktioniert **ohne Internet** und ohne Einrichtung. Auf
 Wunsch lässt sich zusätzlich ein echter KI-Helfer einschalten — siehe
 [BoT mit einem KI-Modell](#bot-mit-einem-ki-modell).
 
+### 🏆 Wettbewerb
+Eine Schule kann einen Programmierwettbewerb in **Python und C++** veranstalten.
+Den Wettbewerb leitet ein eigenes Programm, **ArenaBa**
+([upinitk.com](https://upinitk.com)), auf dem Computer der Lehrkraft; die Schüler
+arbeiten in BlokBa.
+
+- Die Schüler geben einen Code ein, und BlokBa findet ArenaBa im Schulnetz von
+  selbst
+- Während des Wettbewerbs füllt BlokBa den ganzen Bildschirm, andere Optionen
+  sind gesperrt. Die Lehrkraft kann den Bildschirm entsperren
+- Die Schaltfläche **Beispiele prüfen** startet das Programm mit den Beispielen
+  aus der Aufgabe; Punkte geben versteckte Tests nach der Abgabe
+- Fällt das Netzwerk aus, arbeiten die Schüler weiter, und die Abgabe wird
+  automatisch gesendet, sobald die Verbindung wieder da ist
+- Für C++ wird auf dem Schülercomputer der Compiler `g++` gebraucht; er gehört
+  nicht zu BlokBa
+
 ### 🌍 Sprachen
 Oberfläche auf **Bosnisch** (lateinisch und kyrillisch), **Kroatisch**,
 **Englisch** und **Deutsch**. Einführung und Übungen sind übersetzt.

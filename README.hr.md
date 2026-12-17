@@ -200,6 +200,20 @@ u kojem retku i kako se popravlja. Prepoznaje i beskonačnu petlju. Radi **bez
 interneta** i bez ikakvog podešavanja. Po želji se može uključiti i pravi AI
 pomoćnik — vidi [BoT s AI modelom](#bot-s-ai-modelom).
 
+### 🏆 Natjecanje
+Škola može organizirati natjecanje iz programiranja u **Pythonu i C++-u**.
+Natjecanje vodi poseban program **ArenaBa** ([upinitk.com](https://upinitk.com)) na
+računalu nastavnika, a učenici rade u BlokBa.
+
+- Učenik upiše šifru, a BlokBa sama pronađe ArenaBa u školskoj mreži
+- Dok traje natjecanje, BlokBa je preko cijelog zaslona i druge opcije su
+  zaključane. Nastavnik zaslon može otključati
+- Gumb **Provjeri primjere** pokreće program na primjerima iz zadatka, a
+  bodove daju skriveni testovi nakon predaje
+- Ako se mreža prekine, učenik radi dalje, a predaja se pošalje sama čim veza
+  proradi
+- Za C++ je na računalu učenika potreban prevoditelj `g++`, koji nije dio BlokBa
+
 ### 🌍 Jezici
 Sučelje na **bosanskom** (latinica i ćirilica), **hrvatskom**, **engleskom** i
 **njemačkom**. Vodič i vježbe su prevedeni.
